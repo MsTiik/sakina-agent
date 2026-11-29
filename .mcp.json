@@ -1,0 +1,6 @@
+{
+  "mcpServers": {
+    "sakina-foods": { "type": "http", "url": "https://sakinafoods.com/mcp" },
+    "sakina-guides": { "type": "http", "url": "https://sakinafoods.com/docs/mcp" }
+  }
+}

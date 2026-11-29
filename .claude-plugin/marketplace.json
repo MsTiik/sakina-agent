@@ -1,0 +1,8 @@
+{
+  "name": "sakina-foods",
+  "owner": { "name": "Sakina Foods", "email": "hello@sakinafoods.com" },
+  "metadata": { "description": "Sakina Foods' public agent plugin: published facts, talbina guides and its read-only MCP servers." },
+  "plugins": [
+    { "name": "sakina-foods", "source": "./", "description": "Agent skills and MCP servers for Sakina Foods and Sakina Talbina, a ready mix for talbina (barley porridge): the published facts and FAQ, Sakina's talbina guides, and its read-only MCP servers. Not on sale yet.", "version": "1.0.0" }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sakina-foods",
+  "version": "1.0.0",
+  "description": "Agent skills and MCP servers for Sakina Foods and Sakina Talbina, a ready mix for talbina (barley porridge): the published facts and FAQ, Sakina's talbina guides, and its read-only MCP servers. Not on sale yet.",
+  "author": { "name": "Sakina Foods", "email": "hello@sakinafoods.com", "url": "https://sakinafoods.com" },
+  "homepage": "https://sakinafoods.com",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "keywords": ["talbina", "barley", "porridge", "suhoor", "ramadan", "halal", "uk-food"],
+  "repository": "https://github.com/MsTiik/sakina-agent"
+}
